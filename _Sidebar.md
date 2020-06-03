@@ -1,1 +1,1 @@
-Docs
+[](https://github.com/CottonMC/CottonScripting/wiki/)
