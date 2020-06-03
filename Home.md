@@ -1,4 +1,4 @@
-Welcome to the wiki for Cotton Scripting, a datapack-focused scripting API for Fabric and Minecraft 1.14. It allows you to run any JSR-223-compatible scripting engine from commands and interact with the Minecraft world.
+Welcome to the wiki for Cotton Scripting, a datapack-focused scripting API for Fabric and Minecraft 1.15. It allows you to run any JSR-223-compatible scripting engine from commands and interact with the Minecraft world.
 
 ## Importing into a Development Environment
 
